@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: infra-tools
+  annotations:
+    # Argo CD itself runs in this namespace, so it must never delete it
+    argocd.argoproj.io/sync-options: Prune=false,Delete=false
